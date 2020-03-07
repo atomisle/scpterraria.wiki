@@ -10,7 +10,6 @@
  + Security Visor: 25 Iron Bars or 25 Lead Bars using SCP Foundation Fabricator
  + Security Chestplate: 35 Iron Bars, or 35 Lead Bars using SCP Foundation Fabricator
  + Security Leggings: 30 Iron Bars, or 30 Lead Bars using SCP Foundation Fabricator
-
  + Dr. Wondertainment Helmet: 6 Mana Crystals using Dr. Wondertainment's Toybench
  + Dr. Wondertainment Vest: 7 Mana Crystals using Dr. Wondertainment's Toybench
  + Dr. Wondertainment Leggings: 5 Mana Crystals using Dr. Wondertainment's Toybench
