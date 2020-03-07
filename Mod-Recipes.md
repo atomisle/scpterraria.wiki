@@ -16,11 +16,11 @@
  + Dr. Wondertainment Leggings: 5 Mana Crystals using Dr. Wondertainment's Toybench
 
 ### Weapons
- + Baton: 5 Wood, 11 Iron Bars/11 Lead Bars using SCP Fabricator<br>
- + Night Stick: 1 Baton, 15 Meteorite using SCP Fabricator<br>
+ + Baton: 5 Wood, 11 Iron Bars/11 Lead Bars using SCP Fabricator
+ + Night Stick: 1 Baton, 15 Meteorite using SCP Fabricator
 
 ### SCP-294 & Items
- + SCP-294: 50 Iron Bars/50 Lead Bars using Document Crafter<br>
- + Cup: 1 Wood using Workbench<br>
- + Cup of Health: 1 Cup, 10 Gold Coins using SCP-294<br>
- + Cup of Energy: 1 Cup, 3 Gold Coins using SCP-294<br>
+ + SCP-294: 50 Iron Bars/50 Lead Bars using Document Crafter
+ + Cup: 1 Wood using Workbench
+ + Cup of Health: 1 Cup, 10 Gold Coins using SCP-294
+ + Cup of Energy: 1 Cup, 3 Gold Coins using SCP-294
